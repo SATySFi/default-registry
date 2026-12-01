@@ -4,6 +4,6 @@ name: "font-junicode"
 version: "0.0.1"
 source:
   tar_gzip:
-    url: "https://gfngfn.github.io/temp/font-junicode.0.0.1.tar.gz"
-    checksum: "12be1c3bb79e502f58d1209d99b45145"
+    url: "https://github.com/SATySFi/font-junicode/archive/refs/tags/0.0.1.tar.gz"
+    checksum: "b0e35b3567c2c362e2a117f07065d154"
 dependencies: []

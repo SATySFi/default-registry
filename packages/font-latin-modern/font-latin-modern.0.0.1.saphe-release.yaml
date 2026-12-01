@@ -4,6 +4,6 @@ name: "font-latin-modern"
 version: "0.0.1"
 source:
   tar_gzip:
-    url: "https://gfngfn.github.io/temp/font-latin-modern.0.0.1.tar.gz"
-    checksum: "de29a052c59cdb5945f91a0e229ccfc7"
+    url: "https://github.com/SATySFi/font-latin-modern/archive/refs/tags/0.0.1.tar.gz"
+    checksum: "e5b506e053b24953dcd4a5265aef8f64"
 dependencies: []

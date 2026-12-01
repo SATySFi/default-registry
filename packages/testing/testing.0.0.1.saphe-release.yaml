@@ -4,6 +4,6 @@ name: "testing"
 version: "0.0.1"
 source:
   tar_gzip:
-    url: "https://gfngfn.github.io/temp/testing.0.0.1.tar.gz"
-    checksum: "ed770ba037c836d9e4c2c7afd2eaaba1"
+    url: "https://github.com/SATySFi/testing/archive/refs/tags/0.0.1.tar.gz"
+    checksum: "7c64541eebba6669b1cc0bce92913ba2"
 dependencies: []

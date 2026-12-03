@@ -4,8 +4,8 @@ name: "footnote-scheme"
 version: "0.0.1"
 source:
   tar_gzip:
-    url: "https://gfngfn.github.io/temp/footnote-scheme.0.0.1.tar.gz"
-    checksum: "b5cb8a8b8fd704340b677cb7eff7ecc6"
+    url: "https://github.com/SATySFi/footnote-scheme/archive/refs/tags/0.0.1.tar.gz"
+    checksum: "3bcc9401b49cfded4aeee6e9839a0580"
 dependencies:
 - used_as: "Stdlib"
   name: "stdlib"

@@ -4,6 +4,6 @@ name: "hyph-english"
 version: "0.0.1"
 source:
   tar_gzip:
-    url: "https://gfngfn.github.io/temp/hyph-english.0.0.1.tar.gz"
-    checksum: "6ce1e102d25aabf88f470db024faa161"
+    url: "https://github.com/SATySFi/hyph-english/archive/refs/tags/0.0.1.tar.gz"
+    checksum: "b024564d2e524955aa9ba59c5821cc4e"
 dependencies: []

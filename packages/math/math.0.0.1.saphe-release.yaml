@@ -4,8 +4,8 @@ name: "math"
 version: "0.0.1"
 source:
   tar_gzip:
-    url: "https://gfngfn.github.io/temp/math.0.0.1.tar.gz"
-    checksum: "cabb889ad695a7ef3f9fa30db5e06621"
+    url: "https://github.com/SATySFi/math/archive/refs/tags/0.0.1.tar.gz"
+    checksum: "da4a6b91ee5a6985b439ee66417c69d5"
 dependencies:
 - used_as: "Stdlib"
   name: "stdlib"

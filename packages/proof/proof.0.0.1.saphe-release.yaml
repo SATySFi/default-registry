@@ -4,8 +4,8 @@ name: "proof"
 version: "0.0.1"
 source:
   tar_gzip:
-    url: "https://gfngfn.github.io/temp/proof.0.0.1.tar.gz"
-    checksum: "1d16502db2ff91cdefceb51a1b79186c"
+    url: "https://github.com/SATySFi/proof/archive/refs/tags/0.0.1.tar.gz"
+    checksum: "80bba76e9500999552e23ddf97e2d51f"
 dependencies:
 - used_as: "Stdlib"
   name: "stdlib"

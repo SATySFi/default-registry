@@ -4,8 +4,8 @@ name: "std-ja-book"
 version: "0.0.1"
 source:
   tar_gzip:
-    url: "https://gfngfn.github.io/temp/std-ja-book.0.0.1.tar.gz"
-    checksum: "dadd80134f9fea4c400417374fad3f9a"
+    url: "https://github.com/SATySFi/std-ja-book/archive/refs/tags/0.0.1.tar.gz"
+    checksum: "596339eb150fafadc2b7fc64793f6346"
 dependencies:
 - used_as: "Stdlib"
   name: "stdlib"

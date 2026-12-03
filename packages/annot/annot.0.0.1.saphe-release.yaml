@@ -4,8 +4,8 @@ name: "annot"
 version: "0.0.1"
 source:
   tar_gzip:
-    url: "https://gfngfn.github.io/temp/annot.0.0.1.tar.gz"
-    checksum: "7fa37b102bce6baae405c41f00978320"
+    url: "https://github.com/SATySFi/annot/archive/refs/tags/0.0.1.tar.gz"
+    checksum: "97784d3f92b2461f0941c1f6078c4e35"
 dependencies:
 - used_as: "Stdlib"
   name: "stdlib"

@@ -4,8 +4,8 @@ name: "tabular"
 version: "0.0.1"
 source:
   tar_gzip:
-    url: "https://gfngfn.github.io/temp/tabular.0.0.1.tar.gz"
-    checksum: "248ab44cb7a4b25f7b2aa2b928b7a1cf"
+    url: "https://github.com/SATySFi/tabular/archive/refs/tags/0.0.1.tar.gz"
+    checksum: "edc2e1cf309b2967440aaa72bc93bd0f"
 dependencies:
 - used_as: "Stdlib"
   name: "stdlib"

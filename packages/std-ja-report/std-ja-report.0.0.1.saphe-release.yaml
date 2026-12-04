@@ -4,8 +4,8 @@ name: "std-ja-report"
 version: "0.0.1"
 source:
   tar_gzip:
-    url: "https://gfngfn.github.io/temp/std-ja-report.0.0.1.tar.gz"
-    checksum: "8bda7e415e01fad5bd0b392dc5b7d4b2"
+    url: "https://github.com/SATySFi/std-ja-report/archive/refs/tags/0.0.1.tar.gz"
+    checksum: "eab6161554ff9406f8a78d954f84dc2b"
 dependencies:
 - used_as: "Stdlib"
   name: "stdlib"

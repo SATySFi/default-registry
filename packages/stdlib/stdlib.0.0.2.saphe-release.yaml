@@ -1,0 +1,9 @@
+saphe: "^0.1.0-alpha.1"
+satysfi: "^0.1.0-alpha.1"
+name: "stdlib"
+version: "0.0.2"
+source:
+  tar_gzip:
+    url: "https://github.com/SATySFi/stdlib/archive/refs/tags/0.0.2.tar.gz"
+    checksum: "e3cef9b46a60f8124a76cbae7d02ff7b"
+dependencies: []
